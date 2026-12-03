@@ -13,8 +13,7 @@ int _abs(int n)
 	{
 		return (n);
 	}
-	int abs = n * -1;
-
-	return (abs);
+	n = n * -1;
+	return (n);
 }
 
