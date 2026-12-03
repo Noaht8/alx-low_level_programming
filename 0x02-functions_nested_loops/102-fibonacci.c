@@ -20,7 +20,7 @@ int main(void)
 		b = temp;
 		if (i == 48)
 		{
-			printf("%ld\n", temp);
+			printf("%ld\n", a);
 			break;
 		}
 	}
