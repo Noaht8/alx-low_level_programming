@@ -1,6 +1,11 @@
 #include <stdio.h>
 
-void main(void)
+/**
+ * main - print the sum of all the multiples of 3 or 5 below 1024
+ *
+ * Return: 0
+ */
+int main(void)
 {
 	int i;
 	int sum = 0;
@@ -11,4 +16,5 @@ void main(void)
 			sum += i;
 	}
 	printf("%d\n", sum);
+	return (0);
 }
