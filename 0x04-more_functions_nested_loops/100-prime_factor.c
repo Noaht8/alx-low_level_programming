@@ -8,20 +8,15 @@ int main(void)
 {
 	long num = 612852475143;
 	long div = 2;
-	long prime = 0;
 
 	while (div * div <= num)
 	{
 		if (num % div == 0)
-		{
 			num = num / div;
-			if (div > prime)
-				prime = div;
-		}
 		else
 			div++;
 	}
 
-	printf("%ld\n", prime);
+	printf("%ld\n", num);
 	return (0);
 }
