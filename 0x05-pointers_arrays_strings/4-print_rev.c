@@ -7,19 +7,23 @@
  */
 void print_rev(char *s)
 {
-	int length;
 	int i;
+
+	if (s == NULL)
+	{
+		_putchar('');
+		return;
+	}
 
 	for (i = 0; s[i] != '\0'; i++)
 	{
-		length++;
 	}
 
 
-	while (length > 0)
+	while (i > 0)
 	{
-		_putchar(s[length - 1]);
-		length--;
+		_putchar(s[i - 1]);
+		i--;
 	}
 	_putchar('\n');
 }
