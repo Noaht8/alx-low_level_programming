@@ -1,4 +1,5 @@
 #include "main.h"
+#include "stdio.h"
 
 /**
  * print_rev - print a string in reverse
@@ -9,11 +10,7 @@ void print_rev(char *s)
 {
 	int i;
 
-	if (s == NULL)
-	{
-		_putchar('');
-		return;
-	}
+	if (s == NULL) return;
 
 	for (i = 0; s[i] != '\0'; i++)
 	{
