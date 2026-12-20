@@ -1,5 +1,4 @@
 #include "main.h"
-#include "string.h"
 
 /**
  * print_rev - print a string in reverse
@@ -8,7 +7,14 @@
  */
 void print_rev(char *s)
 {
-	size_t length = strlen(s);
+	int length;
+	int i;
+
+	for(i = 0; s[i] != '\0'; i++)
+	{
+		length++;
+	}
+
 
 	while (length > 0)
 	{
