@@ -1,5 +1,5 @@
 #include "main.h"
-#include "sting.h"
+#include "string.h"
 
 /**
  * print_rev - print a string in reverse
